@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Intermittent connection at assembly workstation",
+    "description": "The ethernet connection at workstation 14 disconnects several times during each shift and delays the assembly process. Operators see a timeout message.",
+    "area": "Assembly",
+    "impact": "High"
+  },
+  {
+    "title": "New daily quality dashboard",
+    "description": "The quality team needs a daily dashboard showing defect counts by production line and shift.",
+    "area": "Quality",
+    "impact": "Medium"
+  },
+  {
+    "title": "Scanner access for new operators",
+    "description": "Three new operators cannot access the barcode scanning application. Their accounts need the correct permissions before the next shift.",
+    "area": "Logistics",
+    "impact": "High"
+  }
+]
