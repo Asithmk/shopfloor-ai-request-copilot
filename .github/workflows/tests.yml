@@ -1,4 +1,5 @@
-name: tests
+- name: Run tests
+  run: python -m pytest -qname: tests
 on:
   push:
   pull_request:
